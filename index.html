@@ -2,67 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Welcome to HTML Class</title>
-<style>
-body {
-background-color:grey;
-font-family: Arial, sans-serif;
-margin: 0;
-padding: 0;}
+<title>
+ Traveler
+</title>
+    <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
 
-header {
-background-color:lightblue;
-padding: 20px;
-text-align: center;}
-section {padding: 20px;
-margin-bottom: 20px;}
-
-h1, h2, h3, h4 {color:red;}
-label {
-display: block;
-margin-bottom: 10px;
-}
-
-select {
-padding: 10px;
-margin-bottom: 20px;
-border: 1px;}
-
-</style>
 </head>
 <body>
-<header>
-<h1>HYPERTEXT MARKUP LANGUAGE</h1>
+    <!--navbar-->
+<header class ="navbar">
+<div class="logo">
+    <img src="logo.png" alt="logo">
+    Traveller</div>
+
+<nav class="nav-links">
+        <a href='#'>About</a>
+        <a href='#'>Features</a>
+        <a href='#'>How it works</a>
+        <a href='#'>Prices</a>
+        <a href='#'>Contacts</a>
+</nav>
 </header>
-<p>Welcome to Web Development. This class is designed to introduce you to HTML basics
-and also help you familiarise with web development.</p> 
-<h2> Join us today!!</h2>
-<form action="submit.php" method="post">
-<fieldset>
-<label for="fullname">Enter full name</label>
-<input type="text" name="fullname"><br>
-<label for="Email">E-mail</label>
-<input type="text" id="Email" required><br>
-<label for="password">Create password</label>
-<input type="password" name="password" required><br>
-<label for="confirm-password">Confirm Password:</label>
-<input type="password" id="confirm-password" name="confirm-password" required>
-<h4> Level of understanding</h4>
-<label for="Level of understanding">select level of understanding</label>
-<select name="role">
-<option>Beginner</option>
-<option>Intermediate</option>
-<option>Advanced</option>
-</select><br>
-<input type="submit" value="Submit">
-<fieldset>
-</form>
-<br>
-<section>
-<p>For more studies visit</p>
-<a href="http://www.w3schools.com">Click here</a>
+<section class="header-section ">
+    <div class="header-content">
+    <h1>See the world like a local</h1>
+    <h4>Find a local guide.</h4>
+    <form class="search-form">
+        <div class="input-group">
+            <span class="input-icon">📍</span>
+             <input type="text" placeholder="Enter location">
+        </div>
+        <div class="divider"></div>
+    
+        <div class="input-group">
+            <input type="text" placeholder="dd/mm/yyyy">
+        </div>
+        <div class="divider"></div>
+        <div class="input-group">
+            <input type="text" placeholder="Group size">
+        </div>
+        <button type="submit" class="Search-button">🔍</button>
+    </form>
+
 </section>
+<br><br>
+
+<footer class="site-footer">
+    <div class="footer-item">
+    <nav>
+    <a href="#"><h4>Privacy Policy</h4> </a>
+    </nav>
+    </div>
+
+    <div class="footer-item">
+     <h2>Hand Picked Guide</h2>
+     <p>Carefully selected local guides</p>
+    </div>
+
+  <div class="footer-item">
+    <h2>24/7 Support</h2>
+    <p>We are here to help you anytime</p>
+    <p>© 2026 Traveler. All rights reserved.</p>
+  </div>
+
+</footer>
+
+  </nav>
+  </div>
+</footer>
 </body>
 </html>
-
-
